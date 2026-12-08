@@ -1,0 +1,18 @@
+Running altool at path '/Applications/Xcode_27.1.app/Contents/SharedFrameworks/ContentDelivery.framework/Resources/altool'...
+
+2026-12-08 09:20:52.909 ERROR: [ContentDelivery.Uploader.75B6CBD440] 
+=======================================
+UPLOAD FAILED with 2 errors
+=======================================
+2026-12-08 09:20:52.914 ERROR: [altool.75B6CBD440] This bundle is invalid. The value for key CFBundleShortVersionString [1.0.5] in the Info.plist file must contain a higher version than that of the previously approved version [1.0.5]. Please find more information about CFBundleShortVersionString at https://developer.apple.com/documentation/bundleresources/information_property_list/cfbundleshortversionstring (90062) n/a (ID: G6NZRHOCCRBDSSF6D6BTJORTEU)
+   NSUnderlyingError : A server error occurred. (-19241)
+      code : 90062
+      description : This bundle is invalid. The value for key CFBundleShortVersionString [1.0.5] in the Info.plist file must contain a higher version than that of the previously approved version [1.0.5]. Please find more information about CFBundleShortVersionString at https://developer.apple.com/documentation/bundleresources/information_property_list/cfbundleshortversionstring
+   iris-code : 90062
+Invalid Pre-Release Train. The train version '1.0.5' is closed for new build submissions (90186) n/a (ID: G6NZRHOCCRBDSSF6D6BTJORTEU)
+   NSUnderlyingError : A server error occurred. (-19241)
+      code : 90186
+      description : Invalid Pre-Release Train. The train version '1.0.5' is closed for new build submissions
+   iris-code : 90186
+2026-12-08 09:20:52.918 ERROR: [altool.main] ExitFailure (31)
+Failed to upload package.

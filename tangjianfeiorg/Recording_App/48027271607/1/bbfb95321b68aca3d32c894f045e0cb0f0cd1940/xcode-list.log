@@ -1,0 +1,27 @@
+Command line invocation:
+    /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild -list -workspace /Users/runner/work/Recording_App/Recording_App/RecordingApp.xcworkspace
+
+Resolve Package Graph
+
+
+Resolved source packages:
+  FluidDiarization: /Users/runner/work/Recording_App/Recording_App/Vendor/FluidDiarization
+
+Information about workspace "RecordingApp":
+    Schemes:
+        AliyunOSSiOS
+        AliyunOSSiOS-AliyunOSSiOS_Privacy
+        FluidDiarization
+        lame
+        lame-apple_privacy
+        Pods-RecordingApp
+        Pods-RecordingApp_Test
+        RecordingApp
+        RecordingApp_Test
+        RecordingAudioBroadcast
+        RecordingAudioBroadcast_Test
+        SubscriptionKit
+        UMAPM
+        UMCommon
+        UMDevice
+

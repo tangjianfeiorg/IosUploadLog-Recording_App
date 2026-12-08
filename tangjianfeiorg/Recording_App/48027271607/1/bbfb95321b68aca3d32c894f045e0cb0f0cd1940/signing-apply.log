@@ -1,0 +1,7 @@
+已更新 TargetAttributes 手动签名 target=2
+已更新签名配置：com.recording.absvolt.SystemAudioBroadcast(2), com.recording.absvolt(2)；手动签名 target=2；项目级清理=0；xcconfig=0
+手动签名校验通过：
+target=RecordingApp config=Debug bundleId=com.recording.absvolt profileUuid=af0a93f6-a685-4264-9ac5-af820fec91aa profileName=appstore-com.recording.absvolt-20261208091431319 team=TVRFJ5PW46 identity=Apple Distribution: jianfei tang (TVRFJ5PW46)
+target=RecordingApp config=Release bundleId=com.recording.absvolt profileUuid=af0a93f6-a685-4264-9ac5-af820fec91aa profileName=appstore-com.recording.absvolt-20261208091431319 team=TVRFJ5PW46 identity=Apple Distribution: jianfei tang (TVRFJ5PW46)
+target=RecordingAudioBroadcast config=Debug bundleId=com.recording.absvolt.SystemAudioBroadcast profileUuid=d1b4da59-7e08-4d28-8697-0b9ae47b6432 profileName=appstore-com.recording.absvolt.SystemAudioBroadcast-20261208091431815 team=TVRFJ5PW46 identity=Apple Distribution: jianfei tang (TVRFJ5PW46)
+target=RecordingAudioBroadcast config=Release bundleId=com.recording.absvolt.SystemAudioBroadcast profileUuid=d1b4da59-7e08-4d28-8697-0b9ae47b6432 profileName=appstore-com.recording.absvolt.SystemAudioBroadcast-20261208091431815 team=TVRFJ5PW46 identity=Apple Distribution: jianfei tang (TVRFJ5PW46)
